@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saju Cafe 테스터 안내</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --paper:#f6f0e4; --card:#fffcf6; --edge:#dccfbb; --ink:#2a2521; --soft:#5e554c; --night:#1f2a48; --gold:#f2c66d; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.7 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; word-break:keep-all; }
+  main { max-width:640px; margin:0 auto; padding:0 16px 48px; }
+  .hero { background:linear-gradient(135deg,#2b3a5c,#1b2440); color:#fff; border-radius:0 0 28px 28px; padding:36px 22px 28px; margin:0 -16px 8px; }
+  .hero h1 { margin:0 0 6px; font-size:1.7em; }
+  .hero p { margin:0; color:#ffffffcc; }
+  .step { background:var(--card); border:1px solid var(--edge); border-radius:18px; padding:16px 18px; margin-top:14px; }
+  .num { display:inline-grid; place-items:center; width:30px; height:30px; border-radius:50%; background:var(--night); color:var(--gold); font-weight:700; margin-right:8px; }
+  h2 { font-size:1.1em; margin:0 0 6px; display:flex; align-items:center; }
+  .btn { display:block; text-align:center; background:var(--night); color:#fff; text-decoration:none; font-weight:700; padding:14px; border-radius:14px; margin-top:10px; }
+  .btn.alt { background:#fff; color:var(--night); border:2px solid var(--night); }
+  .note { color:var(--soft); font-size:.94em; }
+  .warn { background:#fff4e0; border:1px solid #f0c98a; border-radius:14px; padding:12px 14px; margin-top:14px; }
+  .hidden { display:none; }
+  footer { margin-top:28px; color:var(--soft); font-size:.9em; text-align:center; }
+  footer a { color:var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <h1>🌙 Saju Cafe 테스터 안내</h1>
+    <p>외국인을 위한 한국 사주 앱이에요. 앱 화면은 영어(일본 폰은 일본어)로 나와요. 4단계, 3분이면 끝나요.</p>
+  </div>
+
+  <div class="warn"><b>꼭 확인:</b> 안드로이드 폰에서, <b>Play 스토어에 로그인된 구글 계정(지메일)</b>으로 진행해 주세요. 아이폰은 아직 지원하지 않아요.</div>
+
+  <div class="step" id="step-group">
+    <h2><span class="num">1</span>테스터 그룹 가입</h2>
+    <p>아래 버튼을 눌러 구글 그룹에 <b>가입</b>해 주세요(“그룹 가입” 버튼). 가입해야 앱이 보여요.</p>
+    <a class="btn" id="groupLink" href="#">테스터 그룹 가입하기</a>
+  </div>
+  <div class="step hidden" id="step-email">
+    <h2><span class="num">1</span>개발자에게 지메일 주소 보내기</h2>
+    <p>Play 스토어에 로그인된 <b>지메일 주소</b>를 모집하신 분께 보내 주세요. 등록이 끝났다는 연락을 받으면 2단계로 가요.</p>
+  </div>
+
+  <div class="step">
+    <h2><span class="num">2</span>테스트 참여하기</h2>
+    <p>아래 버튼을 눌러 <b>“테스터 되기”</b>를 눌러 주세요. 같은 구글 계정으로 로그인돼 있어야 해요.</p>
+    <a class="btn" id="optinWeb" href="#">테스트 참여 페이지 열기</a>
+  </div>
+
+  <div class="step">
+    <h2><span class="num">3</span>앱 설치하기</h2>
+    <p>참여 후 몇 분 뒤 아래 버튼으로 Play 스토어에서 설치해요. “항목을 찾을 수 없음”이 나오면 10~30분 뒤 다시 눌러 주세요.</p>
+    <a class="btn alt" id="storeLink" href="#">Play 스토어에서 설치</a>
+  </div>
+
+  <div class="step">
+    <h2><span class="num">4</span>14일 동안 지워지지 않게 두기</h2>
+    <p>구글 정책상 <b>테스터 12명 이상이 14일 동안 계속 참여</b>해야 정식 출시할 수 있어요. 그동안 앱을 지우지 말고, 하루 한 번 열어 오늘의 운세를 봐 주시면 큰 도움이 돼요.</p>
+    <p class="note">의견은 Play 스토어 앱 페이지의 “비공개 의견 보내기” 또는 모집하신 분께 편하게 보내 주세요. 불편한 점, 틀린 글자, 궁금한 점 모두 환영해요.</p>
+  </div>
+
+  <div class="step">
+    <h2>자주 묻는 질문</h2>
+    <p><b>Q. 버튼을 눌렀는데 “앱을 사용할 수 없음”이 떠요.</b><br>1단계를 한 구글 계정과 Play 스토어 계정이 같은지 확인해 주세요. 폰에 계정이 여러 개면 Play 스토어 오른쪽 위 프로필에서 바꿀 수 있어요.</p>
+    <p><b>Q. 돈이 드나요?</b><br>아니요. 무료예요. 결제 기능이 없어요.</p>
+    <p><b>Q. 내 정보는 안전한가요?</b><br>생년월일은 폰 안에서 계산해요. 로그인은 선택이고, 로그인하면 본인만 볼 수 있는 백업에 저장돼요. <a href="privacy.html">개인정보 처리방침</a></p>
+  </div>
+
+  <footer>Kitelab · <a href="privacy.html">개인정보 처리방침</a> · <a href="delete.html">계정 삭제 요청</a></footer>
+</main>
+<script>
+fetch('testers.config.json').then(r => r.json()).then(c => {
+  const pkg = c.package;
+  document.getElementById('optinWeb').href = 'https://play.google.com/apps/testing/' + pkg;
+  document.getElementById('storeLink').href = 'https://play.google.com/store/apps/details?id=' + pkg;
+  if (c.group) {
+    document.getElementById('groupLink').href = c.group;
+  } else {
+    document.getElementById('step-group').classList.add('hidden');
+    document.getElementById('step-email').classList.remove('hidden');
+  }
+}).catch(() => {});
+</script>
+</body>
+</html>
